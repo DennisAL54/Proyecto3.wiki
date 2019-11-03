@@ -1,0 +1,1 @@
+Se le pide al equipo de trabajo desarrollar un sistema de visualización y modelado de grafos mediante un REST API. El intercambio de información se debe realizar en formato JSON. Adicionalmente se le pide al equipo proveer una lista de endPoints específicos para la realización de los grafos
