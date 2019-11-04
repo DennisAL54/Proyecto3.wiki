@@ -1,3 +1,5 @@
+## Historias De Usuario
+
 1. Como usuario quiero crear un nuevo grafo
 2. Como usuario quiero obtener una lista de grafos guardados
 3. Como usuario quiero borrar todos los grafos
@@ -16,3 +18,22 @@
 16. Como usuario quiero obtener una lista de nodos ordenados por grado
 17. Como usuario quiero obtener la ruta mas corta entre dos nodos
 18. Como usuario quiero poder guardar el progreso en memoria
+
+## Features
+
+### Grafo
+
+1,2,3,4,5,6,18
+
+### Nodos
+
+7,8,9,10,16,17
+
+### Aristas
+
+11,12,13,14,15
+
+
+
+
+
