@@ -38,7 +38,11 @@
 
 ### 8. Como usuario quiero actualizar la "entidad" de un nodo de un grafo específico
 
-* 
+* Buscar nodo 
+* Tomar nodo
+* Tomar entidad
+* Actualizar entidad
+
 
 ### 9. Como usuario quiero eliminar un nodo de un grafo específico
 
