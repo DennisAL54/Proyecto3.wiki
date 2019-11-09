@@ -1,17 +1,17 @@
 ### 1. Como usuario quiero crear un nuevo grafo
 
-* Abrir ventana 
-* Mostrar herramientas
+* Tomar datos
+* Crear nodo
 
 ### 2. Como usuario quiero obtener una lista de grafos guardados
 
-* Tomar grafos
+* Obtener grafos
 * Tomar nombre de los grafos
 * Mostrar nombres
 
 ### 3. Como usuario quiero borrar todos los grafos
 
-* Tomar grafos
+* Obtener grafos
 * Eliminar grafos
 
 ### 4. Como usuario quiero obtener un grafo específico
@@ -22,19 +22,20 @@
 
 ### 5. Como usuario quiero borrar un grafo específico
 
-* Tomar grafo
+* Buscar grafo
 * Borrar grafo
 
 ### 6. Como usuario quiero crear un nodo en un grafo específico
 
+* Encontrar grafo
 * Crear nodo
 * Conectar nodo
 
 ### 7. Como usuario quiero obtener una lista de nodos de un grafo específico
 
 * Buscar nodos
-* Tomar nodos
-* Devolver nodos
+* Obtener nodos
+* Mostrar nodos
 
 ### 8. Como usuario quiero actualizar la "entidad" de un nodo de un grafo específico
 
@@ -46,13 +47,13 @@
 
 ### 9. Como usuario quiero eliminar un nodo de un grafo específico
 
-* Tomar nodo
+* Buscar nodo
 * Borrar nodo
 * Re acomodar grafo
 
 ### 10. Como usuario quiero eliminar todos los nodos de un grafo específico
 
-* Buscar nodos
+* Buscar grafo
 * Tomar nodos
 * Eliminar nodos
 
@@ -70,12 +71,13 @@
 
 ### 13. Como usuario quiero crear una arista nueva para un grafo específico
 
+* buscar grafo
 * Crear arista
 * Conectar arista
 
 ### 14. Como usuario quiero actualizar una arista
 
-* Tomar arista
+* Buscar arista
 * Obtener datos
 * Actualizar arista
 
