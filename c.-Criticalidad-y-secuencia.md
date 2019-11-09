@@ -1,0 +1,1 @@
+![](https://github.com/DennisAL54/Proyecto3/blob/master/Criticalidad%20y%20secuencia.png)
