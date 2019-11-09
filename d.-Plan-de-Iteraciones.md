@@ -1,3 +1,80 @@
 ## Minimal System Span
+
+### Como usuario quiero crear un nuevo grafo
+* Tomar datos
+* Crear nodo
+### Como usuario quiero crear un nodo en un grafo específico
+* Encontrar grafo
+* Crear nodo
+* Conectar nodo
+### Como usuario quiero crear una arista nueva para un grafo específico
+* buscar grafo
+* Crear arista
+* Conectar arista
+### Como usuario quiero poder guardar el progreso en memoria
+* Tomar datos
+* Guardar datos
+
 ## Segunda Iteración
+
+### Como usuario quiero borrar todos los grafos
+* Obtener grafos
+* Eliminar grafos
+### Como usuario quiero actualizar la "entidad" de un nodo de un grafo específico
+* Buscar nodo 
+* Tomar nodo
+* Tomar entidad
+* Actualizar entidad
+### Como usuario quiero obtener todas las aristas de un grafo específico
+* Buscar aristas
+* Tomar aristas
+* Mostrar aristas
+### Como usuario quiero actualizar una arista
+* Buscar arista
+* Obtener datos
+* Actualizar arista
+### Como usuario quiero obtener un grafo específico
+* Buscar grafo
+* Tomar grafo
+* Mostrar grafo
+### Como usuario quiero eliminar todos los nodos de un grafo específico
+* Buscar grafo
+* Tomar nodos
+* Eliminar nodos
+### Como usuario quiero eliminar todas las aristas de un grafo específico
+* Buscar aristas
+* Tomar aristas
+* Borrar aristas
+
 ## Tercera Iteración
+
+### Como usuario quiero borrar un grafo específico
+* Buscar grafo
+* Borrar grafo
+### Como usuario quiero eliminar un nodo de un grafo específico
+* Buscar nodo
+* Borrar nodo
+* Re acomodar grafo
+### Como usuario quiero obtener una lista de nodos ordenados por grado
+* Buscar nodo
+* Tomar nodo
+* Crear lista
+* Ordenar lista
+### Como usuario quiero eliminar una arista específica
+* Buscar arista
+* Tomar arista
+* Borrar arista
+### Como usuario quiero obtener una lista de grafos guardados
+* Obtener grafos
+* Tomar nombre de los grafos
+* Mostrar nombres
+### Como usuario quiero obtener la ruta mas corta entre dos nodos
+* Buscar nodos
+* Tomar nodos
+* Calcular ruta
+* Mostrar ruta
+### Como usuario quiero obtener una lista de nodos de un grafo específico
+* Buscar nodos
+* Obtener nodos
+* Mostrar nodos
+
