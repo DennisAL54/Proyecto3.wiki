@@ -1,4 +1,4 @@
-## Minimal System Span
+# Minimal System Span
 
 ### Como usuario quiero crear un nuevo grafo
 * Tomar datos
@@ -15,7 +15,7 @@
 * Tomar datos
 * Guardar datos
 
-## Segunda Iteración
+# Segunda Iteración
 
 ### Como usuario quiero borrar todos los grafos
 * Obtener grafos
@@ -46,7 +46,7 @@
 * Tomar aristas
 * Borrar aristas
 
-## Tercera Iteración
+# Tercera Iteración
 
 ### Como usuario quiero borrar un grafo específico
 * Buscar grafo
