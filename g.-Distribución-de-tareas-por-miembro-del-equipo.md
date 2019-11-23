@@ -8,5 +8,5 @@ _Asignación de tareas entre los miembros del equipo:_
 
 * Mario Carranza: Implementación del grafo
 * Álvaro González: Implementación del grafo
-* Roy Chavarría: Unión entre lenguajes Java y JavaScript
-* Dennis Jiménez: Visualización del grafo.
+* Roy Chavarría: Página web y visualización del grafo
+* Dennis Jiménez: Rest Api y unión Java-Javascript
