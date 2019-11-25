@@ -4,10 +4,6 @@ Se creó un grafo para la manipulación de datos con el fin de que haciéndo uso
 
 Con la implementación de este grafo se logra obtener información como la frecuencia con la que se realizan llamadas entre 2 dispositivos 
 ******************
-**Algoritmo de ordenación Bubble Sort**
-
-Se implementó como alternativa para el ordenamiento de los nodos al llamar al método para obtener los nodos de un grafo dentro de un array list en orden, ya sea ascendente o descendente. Se adaptó de maner que el algoritmo siga las instrucciones necesarias.
-********
-**Algoritmo de listas enlzadas**
+**Estructura de listas enlzadas**
 
 Se implementó dicho algoritmo para que en cada grafo creado fuera posible agragar nodos y aristas entre cada uno de ellos, así como para los nodos, en los que se debió agregar información como el id del nodo, número de teléfono y arista involucrada.
