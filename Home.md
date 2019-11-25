@@ -6,7 +6,7 @@
 
 **Profesor:** Antonio González Torres
 
-**Estudiantes:** Dennis Jiménez Campos, Roy Chavarría Esquivel, Álvaro, Mario Carranza Castillo.
+**Estudiantes:** Dennis Jiménez Campos, Roy Chavarría Esquivel, Álvaro Gonzalez Ballesteros, Mario Carranza Castillo.
 
 **Grupo:** 3
 
